@@ -8,6 +8,7 @@ If you're thinking this sounds like MineRL, yes. My goal with MCio is to try to 
 - [Installation Guide](Installation)
 - [Getting Started](Getting-Started)
 - [Build Instructions](Build-Instructions)
+- [API Guide](API-Guide)
 - [Related Projects](Related-Projects)
 
 ## Components
