@@ -2,10 +2,13 @@
 
 Welcome to the MCio documentation! MCio is a Minecraft mod that provides a network interface for AI research, allowing programmatic control of the game through simulated keyboard/mouse inputs while providing video frame and state outputs.
 
+If you're thinking this sounds like MineRL, yes. My goal with MCio is to try to provide the same type of interface to Minecraft using modern modding infrastructure.
+
 ## Quick Links
 - [Installation Guide](Installation)
 - [Getting Started](Getting-Started)
 - [Build Instructions](Build-Instructions)
+- [Related Projects](Related-Projects)
 
 ## Components
 
