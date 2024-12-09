@@ -18,7 +18,7 @@ If you're thinking this sounds like MineRL, yes. My goal with MCio is to try to 
 - **Python Integration**: Comes with a companion Python module ([mcio_remote](https://github.com/twoturtles/mcio_remote)) for seamless interaction with the mod
 - **Low-Level Interface**: Operates at the pixel/keyboard/mouse level, similar to MineRL.
 
-## Why Choose MCio?
+## Motivation
 
 MCio aims to lower the barrier to entry for Minecraft AI research:
 
@@ -29,13 +29,6 @@ MCio aims to lower the barrier to entry for Minecraft AI research:
 ## Current Status
 
 This is an early release focused on core functionality. While it does not yet match MineRL's extensive feature set, we're actively developing MCio. In particular, currently there is no automatic world creation. I hope to add those types of features in a separate repo, keeping the core MCio as simple as possible We welcome feedback from MineRL users on features they'd need for potential migration.
-
-## Getting Started
-
-- Documentation: Visit our [Wiki](https://github.com/twoturtles/mcio_remote/wiki) for up to date documentation
-- Mod: [MCio](https://github.com/twoturtles/MCio)
-- Python Module: [mcio_remote](https://github.com/twoturtles/mcio_remote)
-
 
 ## Components
 
