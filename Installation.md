@@ -79,8 +79,10 @@ You can create your own Minecraft instance with Prism. If you've used mods while
 2. Install required mods:
    - Right click the instance icon → Edit → Mods → Download Mods
      > Note: The Download Mods button appears in the upper right corner of the Mods window
+     - Make sure Modrinth is selected in the top-left.
      - Fabric API will probably be the first choice, but you can search for it if necessary -> Select mod for download
      - Search for MCio -> Select mod for download
+     > Note: If you have a different launcher, you can download the mod from its page on [Modrinth](https://modrinth.com/mod/mcio).
      - Review and confirm -> OK
 
 ### Option 3 - Manual Build
