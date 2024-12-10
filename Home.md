@@ -38,6 +38,9 @@ The [MCio mod](https://github.com/twoturtles/MCio) is the core component that in
 - Simulated keyboard/mouse control input
 - Video frame output
 - Game state information
+- Available on [Modrinth](https://modrinth.com/mod/mcio)
 
 ### MCio Remote Python Module
 The [mcio_remote](https://github.com/twoturtles/mcio_remote) Python module provides the client-side interface to MCio. This is the primary tool researchers will use to allow their agents to interact with Minecraft.
+
+It is available from [PyPI](https://pypi.org/project/mcio_remote/), as well as ```pip install mcio_remote```.
