@@ -1,24 +1,9 @@
-<style>
-  /* CSS counter for h2 elements */
-  h2 {
-    counter-reset: h3counter;
-  }
-  h2:before {
-    counter-increment: h2counter;
-    content: counter(h2counter) ". ";
-  }
-  body {
-    counter-reset: h2counter;
-  }
-</style>
-
-
 # Installation Guide
 
 This guide walks through the process of installing MCio and its dependencies.
 
 
-## Installing Prism Launcher
+## 1. Installing Prism Launcher
 
 The project currently uses Prism Launcher as the Minecraft launcher, with plans to develop a more lightweight solution that can be controlled via mcio_remote.
 
@@ -56,7 +41,7 @@ flatpak install flathub org.prismlauncher.PrismLauncher
 flatpak run org.prismlauncher.PrismLauncher
 ```
 
-## MCio Mod Installation (2 Options)
+## 2. MCio Mod Installation (2 Options)
 
 The next step is to acquire the MCio mod. There are 3 options. You can either use a pre-configured instance, create your own instance using the pre-built MCio, or do an MCio build from source.
 
@@ -89,10 +74,10 @@ You can create your own Minecraft instance with Prism. If you've used mods while
 For those who prefer to build from source, see our [Build Instructions](Build-Instructions).
 
 
-## mcio_remote Installation
+## 3. mcio_remote Installation
 - TODO
 - mcio_remote: Available via PyPI (`pip install mcio_remote`)
 - Or install from github
 
-## Next Steps
+## 4. Next Steps
 After installation, proceed to the [Getting Started](Getting-Started) guide to learn how to use MCio.
