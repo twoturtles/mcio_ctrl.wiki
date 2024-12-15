@@ -4,7 +4,7 @@
 
 - [x] Single-agent gym environment
 - [x] Accelerated RL environment
-- [ ] Auto-match actions/obs in async
+- [x] Auto-match actions/obs in async
 - [ ] Built-in Minecraft installer / launcher
     - [ ] Copy instance to a series
     - [ ] Create world from code
