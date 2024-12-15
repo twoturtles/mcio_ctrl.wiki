@@ -11,7 +11,6 @@
     - [ ] Automatic world creation and resetting
 - [ ] Configurable ports
 - [ ] MineRL equivalent (action/obs) gym
-- [ ] Configurable tick rate in async
 - [ ] Make headless easy
 - [ ] Benchmark vs. MineRL
 - [ ] Commands during step? Already support for reset.
@@ -26,6 +25,7 @@
 - [ ] GPU accelerated headless
 - [ ] Record actions/obs interface
 - [ ] Ensure all calls to random in Minecraft use the configured seed 
+- [ ] Configurable tick rate in async
 - [ ] 
 - [ ] 
 - [ ] 
