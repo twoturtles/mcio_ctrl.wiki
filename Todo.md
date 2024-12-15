@@ -14,8 +14,10 @@
 - [ ] Make headless easy
 - [ ] Benchmark vs. MineRL
 - [ ] Commands during step? Already support for reset.
+- [ ] Fully test on linux (x64)
 - [ ] More docs
 - [ ] Log level config
+- [ ] Default to async mode so it doesn't appear frozen
 
 ## 1.0+
 

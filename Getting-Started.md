@@ -4,7 +4,10 @@ This guide will help you get started with using MCio after installation.
 
 ## Launching Minecraft with MCio
 
-MCio suppofts two operating modes set via environment variable, sync and async. For the demo we'll use async.
+MCio suppofts two operating modes set via environment variable, **sync** and **async**. For the demo we'll use async.
+> Note: **Sync** mode is like a normal RL environment. Minecraft waits for an action, then generates an observation. It will go faster than real-time if you send actions that fast. For RL training you'll probably want to use sync mode.
+
+> **Async** mode is like playing regular Minecraft. The world keeps moving even if you don't generate actions. Async mode is helpful during setup when you're testing that everythiing is working properly.
 
 Note: in synchronous mode Minecraft will appear frozen as it waits for actions from the agent.
 
