@@ -9,7 +9,7 @@ If you're thinking this sounds like MineRL, yes. My goal with MCio is to try to 
 - [Getting Started](Getting-Started)
 - [Build Instructions](Build-Instructions)
 - [API Guide](API-Guide)
-- [Progress towards 1.0](../../issues/1)
+- [Progress towards 1.0](../issues/1)
 - [Related Projects](Related-Projects)
 
 ## Key Features
