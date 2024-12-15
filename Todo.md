@@ -16,8 +16,6 @@
 - [ ] Commands during step? Already support for reset.
 - [ ] More docs
 - [ ] Log level config
-- [ ] 
-- [ ] 
 
 ## 1.0+
 
@@ -26,6 +24,3 @@
 - [ ] Record actions/obs interface
 - [ ] Ensure all calls to random in Minecraft use the configured seed 
 - [ ] Configurable tick rate in async
-- [ ] 
-- [ ] 
-- [ ] 
