@@ -1,0 +1,5 @@
+## Besides the agent interface, MCio makes a few other changes to Minecraft
+
+* Pausing on lost focus is disabled
+* Doubling resolution on Mac Retina displays is disabled. Otherwise if you start in 640x640 you'll get frames of size 1280x1280.
+* A frame capture hotkey (default "v") that doesn't print a message to the screen is added. The captures are saved to (instance-dir)/minecraft/frame_captures.
