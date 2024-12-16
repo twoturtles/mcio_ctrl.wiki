@@ -2,6 +2,10 @@
 
 This guide will help you get started with using MCio after installation.
 
+## Quickstart - TODO
+* Start Minecraft in async mode
+* Use mcio_gui.py to play Minecraft through the agent interface
+
 ## Launching Minecraft with MCio
 
 MCio suppofts two operating modes set via environment variable, **sync** and **async**. For the demo we'll use async.
