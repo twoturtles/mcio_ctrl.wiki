@@ -25,8 +25,8 @@ Let's try it out!
 mcio demo
 ```
 This command does several things:
-  * Installs Minecraft in the default data directory (~/.mcio).
-  * Installs Fabric loader, fabric-api and the MCio mod in the new Minecraft instance
+  * Installs Minecraft (directly from Mojang) in the default data directory (~/.mcio). This includes installing Mojang's java alongside the Minecraft instance.
+  * Installs Fabric loader, fabric-api and the MCio mod (all from Modrinth) in the new Minecraft instance
   * Creates a new world and copies it into the Minecraft instance
   * Launches Minecraft directly into the new world
   * Launches a python GUI interface that you can use to control the player in Minecraft.
