@@ -7,7 +7,7 @@ This guide walks through the process of installing MCio and its dependencies. Th
 
 > Note: mcio_remote requires python 3.12 or greater.
 
-Here are the recommended steps. These are tested on MacOS 14.6.1 and Ubuntu 24.04 LTS.
+Here are the recommended commands. These are tested on MacOS 14.6.1 and Ubuntu 24.04 LTS.
 
 ```
 python3 -m venv mcio_venv
@@ -17,18 +17,22 @@ pip install mcio_remote
 
 At this point you should have the **mcio** command in your path. This command provides a cli interface to several common operations. You can use the API to accomplish everything the mcio command does, but the command is useful for getting started.
 
+## 2. Test the installation
+
 Let's try it out!
 
 ```
 mcio demo
 ```
 This command does several things:
-  * Installs Minecraft is the default data directory (~/.mcio).
+  * Installs Minecraft in the default data directory (~/.mcio).
   * Installs Fabric loader, fabric-api and the MCio mod in the new Minecraft instance
   * Creates a new world and copies it into the Minecraft instance
   * Launches Minecraft directly into the new world
   * Launches a python GUI interface that you can use to control the player in Minecraft.
 
-Once everything is running, you will have two seemingly identical Minecraft windows. One is the actual Minecraft window; the other is a python script that is receiving frames from Minecraft and capturing mouse and keyboard actions to send back to the Minecraft process. The MCio gui is using the same interface that an agent would use.
+Once everything is running, you will have two seemingly identical Minecraft windows. One is the actual Minecraft window; the other is a python script that is receiving frames from Minecraft and capturing mouse and keyboard actions to send back to the Minecraft process. You can use either window and see the other follow along. The MCio gui is using the same interface that an agent would use.
 
-> Now that you've completed installation and tested it, go to [Getting Started](Getting-Started) for an overview of MCio.
+## 3. Next step
+
+Now that you've completed installation and tested it, go to [Getting Started](Getting-Started) for an overview of MCio.
