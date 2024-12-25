@@ -1,83 +1,34 @@
 # Installation Guide
 
-This guide walks through the process of installing MCio and its dependencies.
+This guide walks through the process of installing MCio and its dependencies. The python package **mcio_remote** includes a Minecraft installer and launcher which makes installation and setup very easy.
 
 
-## 1. Installing Prism Launcher
+## 1. Install mcio_remote
 
-The project currently uses Prism Launcher as the Minecraft launcher, with plans to develop a more lightweight solution that can be controlled via mcio_remote.
+> Note: mcio_remote requires python 3.12 or greater.
 
-### MacOS Installation
-```bash
-# Download Prism Launcher
-curl -L -O https://github.com/PrismLauncher/PrismLauncher/releases/download/9.1/PrismLauncher-macOS-9.1.zip
+Here are the recommended steps. These are tested on MacOS 14.6.1 and Ubuntu 24.04 LTS.
 
-# Extract and clean up
-unzip PrismLauncher-macOS-9.1.zip
-rm -rf __MACOSX
-
-# Create symbolic link for easy access
-ln -s "Prism Launcher.app/Contents/MacOS/prismlauncher" .
-
-# Create data directory and launch
-mkdir prism_data
-./prismlauncher -d prism_data
-
-# Note: You can ignore the "Unable to Check for Updates" error
+```
+python3 -m venv mcio_venv
+source mcio_venv/bin/activate
+pip install mcio_remote
 ```
 
-### Linux Installation
-```bash
-# Install Flatpak if not already installed
-sudo apt install flatpak
+At this point you should have the **mcio** command in your path. This command provides a cli interface to several common operations. You can use the API to accomplish everything the mcio command does, but the command is useful for getting started.
 
-# Add Flathub repository
-flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+Let's try it out!
 
-# Install Prism Launcher
-flatpak install flathub org.prismlauncher.PrismLauncher
-
-# Launch Prism Launcher
-flatpak run org.prismlauncher.PrismLauncher
 ```
-
-## 2. MCio Mod Installation (2 Options)
-
-The next step is to acquire the MCio mod. There are 3 options. You can either use a pre-configured instance, create your own instance using the pre-built MCio, or do an MCio build from source.
-
-### Option 1 - Easy Installation 
-I've already created a Prism Minecraft Instance with MCio installed. To install it:
-```bash
-# Quit the Prism GUI if running
-./prismlauncher -d prism_data --import https://github.com/twoturtles/MCio/releases/download/MCioInstance/MCioInstance.zip
+mcio demo
 ```
+This command does several things:
+  * Installs Minecraft is the default data directory (~/.mcio).
+  * Installs Fabric loader, fabric-api and the MCio mod in the new Minecraft instance
+  * Creates a new world and copies it into the Minecraft instance
+  * Launches Minecraft directly into the new world
+  * Launches a python GUI interface that you can use to control the player in Minecraft.
 
-### Option 2 - Creating Your Own Instance
+Once everything is running, you will have two seemingly identical Minecraft windows. One is the actual Minecraft window; the other is a python script that is receiving frames from Minecraft and capturing mouse and keyboard actions to send back to the Minecraft process. The MCio gui is using the same interface that an agent would use.
 
-You can create your own Minecraft instance with Prism. If you've used mods while playing Minecraft, this process will be familiar.
-
-1. Add Instance with these settings:
-   - Name: MCio
-   - Version: 1.21.3
-   - Mod Loader: Fabric (Version 0.16.9)
-
-2. Install required mods:
-   - Right click the instance icon → Edit → Mods → Download Mods
-     > Note: The Download Mods button appears in the upper right corner of the Mods window
-     - Make sure Modrinth is selected in the top-left.
-     - Fabric API will probably be the first choice, but you can search for it if necessary -> Select mod for download
-     - Search for MCio -> Select mod for download
-     > Note: If you have a different launcher, you can download the mod from its page on [Modrinth](https://modrinth.com/mod/mcio).
-     - Review and confirm -> OK
-
-### Option 3 - Manual Build
-For those who prefer to build from source, see our [Build Instructions](Build-Instructions).
-
-
-## 3. mcio_remote Installation
-- TODO
-- mcio_remote: Available via PyPI (`pip install mcio_remote`)
-- Or install from github
-
-## 4. Next Steps
-After installation, proceed to the [Getting Started](Getting-Started) guide to learn how to use MCio.
+> Now that you've completed installation and tested it, go to [Getting Started](Getting-Started) for an overview of MCio.
