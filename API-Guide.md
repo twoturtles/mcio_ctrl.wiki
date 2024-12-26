@@ -8,7 +8,7 @@
 
 The MCio mod provides a foundational interface to Minecraft. This opens up the possibility of creating many different types of gym environments, with customizable actions and observation spaces. The current environment serves as a prototype to guide the development of the foundational API components. At this point I believe it covers much of the MineRL v1.0 functionality.
 
-* **mcio_env.py** provides a Gym environment for Minecraft. See [tutorial.py](../mcio_remote/blob/main/examples/tutorial.py) for a working example.
+* **mcio_env.py** provides a Gym environment for Minecraft. See [tutorial.py](../../mcio_remote/blob/main/examples/tutorial.py) for a working example.
 
 ### Lower-level usage
 
