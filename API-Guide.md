@@ -30,19 +30,46 @@ The MCio mod provides a foundational interface to Minecraft. This opens up the p
 }
 ```
 
+cursor_pos_rel is the relative movement of the mouse, which corresponds with a change in the player's viewpoint.
+
+#### Observation Space
+
+```
+{
+   'frame': Box(0, 255, (480, 640, 3), uint8),
+   'player_pitch': Box(-90.0, 90.0, (1,), float32),
+   'player_pos': Box(-inf, inf, (3,), float32), 
+   'player_yaw': Box(-180.0, 180.0, (1,), float32)
+}
+```
+
+frame is a numpy array of the specified size. You can set the frame size when initializing the environment (TODO).
+
+
+> Note: The action and observation spaces provided by MCio have other entries, but these are the ones exposed by this environment.
+
+
 ### Lower-level usage
 
-* Use **controller.py** to connect to Minecraft.
+This is an overview of what is available in the API. There is a fair amount of documentation within the code. And, everything has type hints.
+
+`from mcio_remote import...`
+
+`controller` - Handles the connection to Minecraft.
   * Use **ControllerSync** for interacting with Minecraft when it is in ***sync mode***
   * Use **ControllerAsync** for interacting with Minecraft when it is in ***async mode***
 
+  * `__init__()` establishes the connection. Use `send_action()` and `recv_observation()` for communication with Minecraft.
+
   > Note: While both controllers will work in either mode, they're optimized for their respective modes.
 
-* **network.py** shows the packet definitions for Actions and Observations. A gym environment may expose only a subset of these.
+* `network` - Provides the packet definitions for Actions and Observations. A gym environment may expose only a subset of these. The protocol is versioned to allow future expansion.
+  * The key and mouse button definitions are in the `glfw` package installed as a dependency of mcio_remote. These are the same definitions that Minecraft uses, so you can send any key / button / combination you want. For example, to jump you would add the tuple `(glfw.KEY_SPACE, glfw.PRESS)` to the `action.keys` list.
+    > Note: there is one oddity with the key and mouse button actions at this level. Minecraft considers a key/button pressed until it receives a `glfw.RELEASE` for that key/button. This means that if you send jump in one action, the agent will keep jumping until you send a release. Here are two ways to handle this: 1) track PRESS actions in a `set`, and when sending a packet add a RELEASE for every item in the set that is not currently pressed, then remove that key from the set (this is how mcio_env handles in). 2) Just send all keys you might use as RELEASE unless they are pressed.
 
-* **ImageStreamGui** in **gui.py** provides a simple interface for displaying frames received via observations.
-  * gym_lite.py has a good, simple example of using ImageStreamGui
-  * examples/mcio_gui.py has a more complicated example that includes capturing keyboard and mouse actions
+* `gui` - The `ImageStreamGui` class provides a simple interface for displaying frames received via observations. Within the Gym environment, this is used to provide render_mode="human".
+  * [gym_lite.py](../blob/main/examples/gym_lite.py) has a simple example of using ImageStreamGui
+  * [mcio_gui.py](../blob/main/mcio_remote/mcio_gui.py) has a more complicated example that includes capturing keyboard and mouse actions
 
 ## Management API
 
