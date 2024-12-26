@@ -23,6 +23,11 @@ There are a few other minor features that MCio provides. See [[Other-Features]].
 
 mcio_remote provides several features for Minecraft management and agent interaction.
 
+### Agent Features
+
+TODO
+
+
 ### Utility Features
 
 mcio_remote provides the Python API that an agent will use to interact with Minecraft. It also provides utility APIs to manage Minecraft instances and worlds.
@@ -42,10 +47,6 @@ instances     mcio.yaml     servers       world_storage
 
 * **world_storage** in a central repository for Minecraft worlds. After generation, the world is saved here. You can use the mcio command or API to copy worlds between storage and Minecraft instances. This way you can preserve a world with a certain setup in world_storage, and copy it over to an instance to start a fresh session.
 
-### Agent Features
-
-TODO
-
 ## Next Steps
-- Review the API documentation (coming soon)
+- Review the [[API-Guide]]
 - Check out example scripts in the mcio_remote repository
