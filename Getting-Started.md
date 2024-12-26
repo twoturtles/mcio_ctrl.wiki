@@ -8,7 +8,7 @@ There are two components to the MCio project. The first is a Fabric mod, **MCio*
 
 ## MCio overview
 
-The MCio mod primarily provides a network interface for controlling the player in Minecraft. MCio can run in two modes - **sync** and **async**.
+mcio_remote provides the Python API that an agent will use to interact with Minecraft. It also provides utility APIs to manage Minecraft instances and worlds.
 
   * **sync** mode is what you will likely want to use for RL training. It provides the *step* semantics of a typical gym interface. That is, Minecraft will pause while it waits for an action. Once the action is received, Minecraft will process it (one game tick) and send back an observation. Then it waits for the next action. The Minecraft tick timers are disabled, so the number of steps per second is only limited by hardware.
 
@@ -30,22 +30,23 @@ TODO
 
 ### Utility Features
 
-mcio_remote provides the Python API that an agent will use to interact with Minecraft. It also provides utility APIs to manage Minecraft instances and worlds.
+At a high level, the utility APIs of mcio_remote allow Minecraft instance and world management. In the background, mcio_remote stores everything under a single (configurable) directory (```~/.mcio/``` by default). This directory is referred to as the ```mcio_dir``` in code and the mcio command. 
 
-mcio_remote stores everything under a single (configurable) directory (```~/.mcio/``` by default). This directory is referred to as the ```mcio_dir``` in code and the mcio command. 
 
 ```
 ls ~/.mcio
 instances     mcio.yaml     servers       world_storage
 ```
 
-* **instances** is where Minecraft installations go. You can have multiple installations; each will be in a directory under instances. Each installation includes its own configuration, java runtime, and worlds.
+* ```instances``` is where Minecraft installations go. You can have multiple installations; each will be in a directory under instances. Each installation includes its own configuration, java runtime, and worlds.
 
-* **mcio.yaml** contains configuration that is saved as you install instances and create and move worlds. The API and mcio command will automatically update this.
+* ```mcio.yaml``` contains configuration that is saved as you install instances and create and move worlds. The API and mcio command will automatically update this.
 
-* **servers** contains installations of the stand-alone Minecraft server from Mojang. This is used for world generation.
+* ```servers``` contains installations of the stand-alone Minecraft server from Mojang. This is automatically installed and used by the world generation API.
 
-* **world_storage** in a central repository for Minecraft worlds. After generation, the world is saved here. You can use the mcio command or API to copy worlds between storage and Minecraft instances. This way you can preserve a world with a certain setup in world_storage, and copy it over to an instance to start a fresh session.
+* ```world_storage``` in a central repository for Minecraft worlds. After generation, the world is saved here. You can use the mcio command or API to copy worlds between storage and Minecraft instances. This way you can preserve a world with a certain setup in world_storage, and copy it over to an instance to start a fresh session.
+
+> Note: The ```mcio``` command is a thin cli wrapper around the functions provided by the API.
 
 ## Next Steps
 - Review the [[API-Guide]]
