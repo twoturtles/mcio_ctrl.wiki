@@ -25,7 +25,7 @@ source mcio_venv/bin/activate
 pip install mcio_remote
 ```
 
-At this point you should have the **mcio** command in your path. This command provides a cli interface to several common operations. You can use the API to accomplish everything the mcio command does, but the command is useful for getting started.
+At this point you should have the ```mcio``` command in your path. This command provides a cli interface to several common operations. You can use the API to accomplish everything the mcio command does, but the command is useful for getting started.
 
 ## 2. Test the installation
 
@@ -49,11 +49,11 @@ Now that you've completed installation and tested it, go to [Getting Started](Ge
 
 ## Addendum
 
-Setting up Minecraft by hand is also relatively easy, especially if you're familiar with adding mods. I recommend [Prism Launcher](https://prismlauncher.org/). You'll need to install Minecraft 1.21.3, the Fabric loader, and the fabric-api and MCio mods.
+Setting up Minecraft by hand is also relatively easy, especially if you're familiar with adding mods. I recommend [Prism Launcher](https://prismlauncher.org/); it works well on both Mac and Linux. You'll need to install Minecraft 1.21.3, the Fabric loader, and the fabric-api and MCio mods.
 
 There's one other important step if you're using something other than mcio as a launcher - you must pass an environment variable to Minecraft to set the MCio mode. See [Getting-Started](Getting-Started) for an explanation of MCio mode. Under instance settings, Prism has a page for setting environment variables.
 
 The choices are:
-  * MCIO_MODE=async (default)
-  * MCIO_MODE=sync
-  * MCIO_MODE=off
+  * ```MCIO_MODE=async``` (default)
+  * ```MCIO_MODE=sync```
+  * ```MCIO_MODE=off```
