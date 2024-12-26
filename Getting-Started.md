@@ -50,4 +50,4 @@ instances     mcio.yaml     servers       world_storage
 
 ## Next Steps
 - Review the [[API-Guide]]
-- Check out example scripts in the mcio_remote repository
+- Check out [example scripts](../tree/main/examples) in the mcio_remote repository
