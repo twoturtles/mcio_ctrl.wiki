@@ -73,10 +73,12 @@ This is an overview of what is available in the API. There is a fair amount of d
 
 ## Management API
 
-* Minecraft Installer
-* Minecraft Launcher
-* Instance Management
-* World generation and management
+TODO
+* `instance.py` - Installer`, `Launcher`, `InstanceManager`
+* `world.py` - World creation, copying, deleting
+* `config.py` - Used internally. Probably not needed by users.
+* `server.py` - Used internally for world creation. Probably not needed for users.
+* `util.py` - OptionsTxt
 
 
 ## Example scripts
