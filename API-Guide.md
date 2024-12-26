@@ -68,7 +68,7 @@ This is an overview of what is available in the API. There is a fair amount of d
     > Note: there is one oddity with the key and mouse button actions at this level. Minecraft considers a key/button pressed until it receives a `glfw.RELEASE` for that key/button. This means that if you send jump in one action, the agent will keep jumping until you send a release. Here are two ways to handle this: 1) track PRESS actions in a `set`, and when sending a packet add a RELEASE for every item in the set that is not currently pressed, then remove that key from the set (this is how mcio_env handles in). 2) Just send all keys you might use as RELEASE unless they are pressed.
 
 * `gui` - The `ImageStreamGui` class provides a simple interface for displaying frames received via observations. Within the Gym environment, this is used to provide render_mode="human".
-  * [gym_lite.py](../blob/main/examples/gym_lite.py) has a simple example of using ImageStreamGui
+  * [gym_lite.py](../blob/main/mcio_remote/gym_lite.py) has a simple example of using ImageStreamGui
   * [mcio_gui.py](../blob/main/mcio_remote/mcio_gui.py) has a more complicated example that includes capturing keyboard and mouse actions
 
 ## Management API
