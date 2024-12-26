@@ -32,7 +32,6 @@ MCio aims to lower the barrier to entry for Minecraft AI research:
 This is an early release focused on core functionality. While it does not yet match MineRL's extensive feature set, we're actively developing MCio.
 
 See [Issue #1](../issues/1) for status and the current goals. Feedback welcome!
-
 ## Components
 
 ### MCio Mod
