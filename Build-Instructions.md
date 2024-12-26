@@ -1,6 +1,6 @@
 # Build Instructions
 
-This page provides instructions for building MCio components from source. Note that for most users, installing mcio_remote via PyPI and using the the mcio command / API to set up Minecraft is recommended.
+This page provides instructions for building MCio components from source. Note that for most users, installing mcio_remote via pip and using the the mcio command / API to set up Minecraft is recommended.
 
 ## Building MCio Mod
 
@@ -20,6 +20,7 @@ If you want to work on the code, make sure you're using the free [IntelliJ](http
 ```
 git clone https://github.com/twoturtles/mcio_remote.git
 cd mcio_remote
+hatch build
 hatch shell
 mcio ...
 
