@@ -4,7 +4,6 @@
 1. [[Installation]]
 1. [[Getting-Started]]
 1. [[API-Guide]]
-1. [Status](../issues/1)
 
 ***
 

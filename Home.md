@@ -2,8 +2,6 @@
 
 Welcome to the MCio documentation! [MCio](https://modrinth.com/mod/mcio) is a Minecraft mod that provides a network interface for AI agents, allowing programmatic control of the game through simulated keyboard/mouse inputs while providing video frame and state outputs.
 
-If you're thinking this sounds like MineRL, yes. My goal with MCio is to try to provide the same type of interface to Minecraft using modern modding infrastructure.
-
 ## Quick Links
 - [Installation Guide](Installation)
 - [Getting Started](Getting-Started)
@@ -16,7 +14,7 @@ If you're thinking this sounds like MineRL, yes. My goal with MCio is to try to 
 
 - **Gymnasium Environment**: A synchronous mode that provides a step-based interface compatible with the Gymnasium RL library. The python module includes a Gymnasium 1.0 environment.
 - **Real-time Interface**: An asynchronous interface where the game continues regardless of agent action timing.
-- **Python Integration**: Comes with a companion Python module ([mcio_remote](https://pypi.org/project/mcio_remote/)) for seamless interaction with the mod, Minecraft instance and world management.
+- **Python Integration**: Comes with a companion Python module ([mcio_ctrl](https://pypi.org/project/mcio_ctrl/)) for seamless interaction with the mod, Minecraft instance and world management.
 - **Low-Level Interface**: Operates at the pixel/keyboard/mouse level, similar to MineRL.
 
 ## Motivation
@@ -42,6 +40,6 @@ The [MCio mod](https://github.com/twoturtles/MCio) is the core component that in
 - Available on [Modrinth](https://modrinth.com/mod/mcio)
 
 ### MCio Remote Python Module
-The [mcio_remote](https://github.com/twoturtles/mcio_remote) Python module provides the client-side interface to MCio. This is the primary tool researchers will use to allow their agents to interact with Minecraft.
+The [mcio_ctrl](https://github.com/twoturtles/mcio_ctrl) Python module provides the client-side interface to MCio. This is the primary tool researchers will use to allow their agents to interact with Minecraft.
 
-It is available from [PyPI](https://pypi.org/project/mcio_remote/), as well as ```pip install mcio_remote```.
+It is available from [PyPI](https://pypi.org/project/mcio_ctrl/), as well as ```pip install mcio_ctrl```.

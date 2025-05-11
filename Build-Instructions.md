@@ -1,6 +1,6 @@
 # Build Instructions
 
-This page provides instructions for building MCio components from source. Note that for most users, installing mcio_remote via pip and using the the mcio command / API to set up Minecraft is recommended.
+This page provides instructions for building MCio components from source. Note that for most users, installing mcio_ctrl via pip and using the the mcio command / API to set up Minecraft is recommended.
 
 ## Building MCio Mod
 
@@ -15,11 +15,11 @@ cd MCio
 ```
 If you want to work on the code, make sure you're using the free [IntelliJ](https://www.jetbrains.com/idea/download/) community edition and the Minecraft development [plugin](https://plugins.jetbrains.com/plugin/8327-minecraft-development). See the Fabric [docs](https://fabricmc.net/develop/) for more info.
 
-## Building mcio_remote
+## Building mcio_ctrl
 
 ```
-git clone https://github.com/twoturtles/mcio_remote.git
-cd mcio_remote
+git clone https://github.com/twoturtles/mcio_ctrl.git
+cd mcio_ctrl
 hatch build
 hatch shell
 mcio ...
