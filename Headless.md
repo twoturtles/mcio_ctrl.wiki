@@ -21,14 +21,14 @@ From code:
 from mcio_ctrl import types
 from mcio_ctrl.envs import mcio_env
 
-# The gpu-lib option sets __GLX_VENDOR_LIBRARY_NAME
+# The gpu_lib option sets __GLX_VENDOR_LIBRARY_NAME
 opts = types.RunOptions(mcio_mode=types.MCioMode.SYNC, hide_window=True, gpu_lib="nvidia")
 env = mcio_env.MCioEnv(opts)
 ```
 
 I've only used `nvidia`, but `amd` and `mesa` are also valid options for the library name where applicable.
 
-## Remote viewing
+## Remote viewing - VNC
 
 You can use VNC to view the headless desktop if needed.
 However, Minecraft’s CURSOR_DISABLED mode isn’t supported in VNC, so you won’t be able to control the game this way.
@@ -49,3 +49,28 @@ mcio inst launch DemoInstance -w DemoWorld
 
 Connect via tigervnc, for example.
 
+## Remote Viewing via SSH
+
+You can use SSH port forwarding to view a remote Minecraft instance locally using the `mcio gui` tool.  
+(Note: MCio currently supports only one client connection at a time, so this won't allow simultaneous viewing of a running agent. That feature could be added with minimal effort.)
+
+### Step 1: Set up port forwarding (run on **localhost**)
+```bash
+ssh -L 4001:localhost:4001 -L 8001:localhost:8001 <remote-host>
+```
+
+### Step 2: Launch Minecraft remotely (run on remote host)
+
+```bash
+__GLX_VENDOR_LIBRARY_NAME=nvidia MCIO_ASYNC_OBSERVATION_TRIGGER=tick \
+  xvfb-run mcio inst launch DemoInstance -w DemoWorld
+```
+
+Setting MCIO_ASYNC_OBSERVATION_TRIGGER=tick reduces the observation rate to 20 per second (1 per game tick),
+which works better over SSH compared to the default frame-based setting.
+
+### Step 3: Start the GUI locally (run on localhost)
+
+```bash
+mcio gui
+```
