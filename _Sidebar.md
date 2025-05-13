@@ -3,7 +3,13 @@
 1. [[Home]]
 1. [[Installation]]
 1. [[Getting-Started]]
+
+## Usage Guide
+
 1. [[API-Guide]]
+1. [[MCioConfig]]
+1. [[Headless]]
+1. [[Performance]]
 
 ***
 

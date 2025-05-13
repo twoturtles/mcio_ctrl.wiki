@@ -1,0 +1,51 @@
+# Headless + GPU
+
+Headless operation including GPU support is quite easy. The two main requirements are using **xvfb** and the **__GLX_VENDOR_LIBRARY_NAME** environment variable.
+
+## Setup
+
+```
+sudo apt install xvfb
+```
+
+## Running
+
+From the CLI:
+
+```
+MCIO_MODE=sync MCIO_HIDE_WINDOW=true __GLX_VENDOR_LIBRARY_NAME=nvidia xvfb-run mcio inst launch DemoInstance -w DemoWorld
+```
+
+From code:
+```
+from mcio_ctrl import types
+from mcio_ctrl.envs import mcio_env
+
+# The gpu-lib option sets __GLX_VENDOR_LIBRARY_NAME
+opts = types.RunOptions(mcio_mode=types.MCioMode.SYNC, hide_window=True, gpu_lib="nvidia")
+env = mcio_env.MCioEnv(opts)
+```
+
+I've only used `nvidia`, but `amd` and `mesa` are also valid options for the library name where applicable.
+
+## Remote viewing
+
+You can use VNC to view the headless desktop if needed.
+However, Minecraft’s CURSOR_DISABLED mode isn’t supported in VNC, so you won’t be able to control the game this way.
+
+```
+ssh -L 5900:localhost:5900 <remote-host>
+sudo apt install x11vnc
+# Run in tmux windows
+Xvfb :1 -screen 0 1280x720x24
+x11vnc -display :1 -nopw -listen localhost -xkb
+```
+
+```
+export DISPLAY=:1
+export __GLX_VENDOR_LIBRARY_NAME=nvidia
+mcio inst launch DemoInstance -w DemoWorld
+```
+
+Connect via tigervnc, for example.
+

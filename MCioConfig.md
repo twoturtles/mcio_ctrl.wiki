@@ -1,6 +1,6 @@
 # MCio Configuration Options
 
-These are the configuration options for the MCio mod. These are passed to Minecraft via environment variable (e.g., `MCIO_MODE=SYNC`).
+The following options configure the behavior of the MCio mod and are passed to Minecraft as environment variables (e.g., `MCIO_MODE=SYNC`). They control aspects such as mode selection, display settings, and performance tuning.
 
 The `mcio_ctrl` API provides arguments to set these options programatically when launching Minecraft. See `RunOptions` in [`types.py`](../tree/main/mcio_ctrl/types.py).
 
