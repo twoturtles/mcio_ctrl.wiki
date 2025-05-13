@@ -27,7 +27,7 @@ Welcome to the MCio documentation! [MCio](https://modrinth.com/mod/mcio) is a Mi
 
 ### Motivation
 
-I believe Minecraft strikes a unique balance between the simplicity of Atari environments and the real-world complexity of robotics. It’s open-ended, supports arbitrarily complex tasks, and operates on long time horizons—making it an ideal platform for developing and studying advanced AI agents.
+I believe Minecraft strikes a unique balance between the (relative) simplicity of [ALE](https://ale.farama.org/environments/) and the real-world complexity of robotics. It’s open-ended, supports arbitrarily complex tasks, and operates on long time horizons—making it an ideal platform for developing and studying advanced AI agents.
 
 My goal isn’t just to build an agent that can efficiently gather resources or complete tasks. I want to create something closer to a human-level assistant or companion—an agent that values aesthetics as well as utility. For example, it shouldn’t leave floating trees or create chaotic landscapes; it should make the world beautiful.
 
