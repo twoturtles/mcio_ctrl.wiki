@@ -1,0 +1,77 @@
+# MCio Configuration Options
+
+These are the configuration options for the MCio mod. These are passed to Minecraft via environment variable (e.g., `MCIO_MODE=SYNC`).
+
+The `mcio_ctrl` API provides arguments to set these options programatically when launching Minecraft. See `RunOptions` in [`types.py`](../tree/main/mcio_ctrl/types.py).
+
+If you're using the `mcio` command to launch Minecraft, pass in the options via environment variable.
+```
+MCIO_HIDE_WINDOW=true MCIO_MODE=sync mcio inst launch DemoInstance -w DemoWorld
+```
+
+The `mcio` command also provides a way to get MCio / Minecraft to print out the argument help.
+
+```
+mcio inst launch DemoInstance --mcio-help
+```
+
+
+## MCio Configuration Options
+
+### General Options
+
+- **`MCIO_HELP`** `[boolean]`  
+  **Default:** `false`  
+  Show this help message and exit.
+
+- **`MCIO_MODE`** `[[OFF, SYNC, ASYNC]]`  
+  **Default:** `ASYNC`  
+  Set the operation mode.
+
+### Communication Options
+
+- **`MCIO_OBSERVATION_PORT`** `[int]`  
+  **Default:** `8001`  
+  Port for sending observations.
+
+- **`MCIO_ACTION_PORT`** `[int]`  
+  **Default:** `4001`  
+  Port for receiving actions.
+
+### Display Options
+
+- **`MCIO_HIDE_WINDOW`** `[boolean]`  
+  **Default:** `false`  
+  Hide the Minecraft window.
+
+- **`MCIO_DO_RETINA_HACK`** `[boolean]`  
+  **Default:** `true`  
+  Disable retina double resolution.
+
+### Performance Options
+
+- **`MCIO_UNLIMITED_FPS`** `[boolean]`  
+  **Default:** `SYNC=true`, `ASYNC=false`  
+  Disable Minecraft FPS limiting.  
+  *Note: default depends on `MCIO_MODE` setting.*
+
+- **`__GLX_VENDOR_LIBRARY_NAME`** `['nvidia', 'amd', 'mesa']`  
+  Use to enable a GPU in headless mode on Linux.
+
+- **`MCIO_SYNC_SPEED_TEST`** `[boolean]`  
+  **Default:** `false`  
+  Enable sync mode speed testing.
+
+### Advanced Options
+
+- **`MCIO_ASYNC_OBSERVATION_TRIGGER`** `[[TICK, FRAME]]`  
+  **Default:** `FRAME`  
+  Trigger method for async observations.
+
+- **`MCIO_EXP1`** `[boolean]`  
+  **Default:** `false`  
+  Enable experimental feature 1. This can improve performance by capturing frames asynchronously. So far it only works on Linux.
+
+- **`MCIO_FRAME_TYPE`** `[[RAW]]`  
+  **Default:** `RAW`  
+  Set the frame type format.
