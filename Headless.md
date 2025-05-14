@@ -1,6 +1,6 @@
 # Headless + GPU
 
-Headless operation including GPU support is quite easy. The two main requirements are using **xvfb** and the **__GLX_VENDOR_LIBRARY_NAME** environment variable.
+Headless operation including GPU support on Linux is quite easy. The two main requirements are using **xvfb** and the **__GLX_VENDOR_LIBRARY_NAME** environment variable.
 
 ## Setup
 
