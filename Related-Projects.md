@@ -1,69 +1,96 @@
-# Rough Notes on Minecraft AI Landscape
+# Rough Notes on the Minecraft AI Landscape
 
-CLEANUP TODO
+This is my rough understanding. There are likely errors. Please correct me.
 
-* MineRL
-    * Most similar to MCio. My goal with MCio is to try to provide the same type of interface to Minecraft using modern modding infrastructure.
-    * CMU
-* Dreamer
-    * Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, Timothy Lillicrap
-    * Mastering Diverse Domains through World Models
-* Project Malmo
-    * 2016
-    * https://microsoft.github.io/malmo/blog/Getting_Started/
-    * Microsoft
-    * MalmoEnv
-    * Marlo
-        * Microsoft / crowdAI
-        * 2018 - 
-* MineDojo
-    * Somewhat of a fork of MineRL - Provides its own gym environment 
-    * Linxi (Jim) Fan, Guanzhi Wang, Yunfan Jiang, Ajay Mandlekar, Yuncong Yang, Haoyi Zhu, Andrew Tang, De-An Huang, Yuke Zhu, Anima Anandkumar
-    * Building Open-Ended Embodied Agents with Internet-Scale Knowledge
-    * NeurIPS2022
-    * Nvidia?
-    * MineCLIP: Foundation Model for MineDojo
-    * Voyager - see below
-* VPT
-    * OpenAI
-    * 2022
-* CraftJarvis
-    * GROOT: Learning to Follow Instructions by Watching Gameplay Videos
-* STEVE-1
-    * U of Toronto
-    * https://github.com/Shalev-Lifshitz/STEVE-1
-    * Uses MineRL, MineClip, MineDojo
-* Voyager
-    * Nvidia, 
-    * LLM/API Minecraft via Mineflayer
-    * Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, Yuke Zhu, Linxi Fan, Anima Anandkumar
-    * Voyager: An Open-Ended Embodied Agent with Large Language Models
-        * 2023
-    * Forks
-        * https://github.com/atomwalk12/QuestLlama
-            * Our goal is to build an autonomous agent in Minecraft using open-source LLaMA 3 models.
-        * MindAgent - See below
-        * Voyager-Ollama
-            * https://github.com/Janmorgen/Voyager-Ollama
-* MindAgent
-    * https://mindagent.github.io/
-    * Microsoft, Stanford, Fei Fei Li
+---
 
-* Altera 
-    * https://altera.al	
-    * We build machines with fundamental human qualities, starting with friends that can play video games with you.
-    * Seems to be another LLM/API
-* Minepal
-    * https://minepal.net/
-    * Your AI companion in Minecraft
-* Mineflayer
-    * Javascript bot api
-    * Python bindings also
-* World Labs
-    * https://www.worldlabs.ai/
-    * Fei-Fei Li
-    * Spatial AI
-    * Large World Models to perceive, generate, and interact with the 3D world.
-* Baritone
-    * https://github.com/cabaletta/baritone
-    * Minecraft pathfinder bot
+## 🧪 Research Platforms & Projects
+
+### **MineRL**
+- Goal: Learn complex tasks from human demonstration and reward.
+- Most similar to **MCio** — MCio aims to offer a similar interface but built on modern modding infrastructure.
+- Created at **CMU**.
+- Used in the **MineRL BASALT** and **MineRL Diamond** competitions.
+
+### **Project Malmo**
+- Created by **Microsoft Research** (2016).
+- [Malmo Website](https://microsoft.github.io/malmo/blog/Getting_Started/)
+- Original basis for MineRL
+- **MalmoEnv**: Python Gym interface.
+- **MARLO**: Multi-agent extension; launched via crowdAI (2018).
+
+### **MineDojo**
+- Extended/forked from MineRL with additional Internet-scale data and knowledge grounding.
+- [Paper (NeurIPS 2022)](https://arxiv.org/abs/2206.08853): _Building Open-Ended Embodied Agents with Internet-Scale Knowledge_
+- Includes **MineCLIP**: Foundation model trained on gameplay videos.
+- Created by researchers at **Nvidia**, **Stanford**, **UT Austin**, etc.
+- Core authors: Linxi (Jim) Fan, Guanzhi Wang, Yunfan Jiang, Anima Anandkumar...
+
+### **Dreamer**
+- World model-based RL framework (not Minecraft-specific, but relevant to MC AI).
+- Authors: Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, Timothy Lillicrap
+- [Dreamer site](https://danijar.com/project/dreamer/)
+- Paper: _Mastering Diverse Domains through World Models_
+
+### **VPT (Video PreTraining)**
+- By **OpenAI** (2022).
+- Trains on YouTube videos of Minecraft to imitate human play.
+- Uses behavioral cloning from unlabeled data.
+- [OpenAI blog](https://openai.com/research/vpt)
+
+### **Voyager**
+- LLM-driven agent that autonomously explores and learns in Minecraft.
+- Uses **Mineflayer** (JS bot API) with an LLM agent loop.
+- Authors: Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Anima Anandkumar...
+- Paper: _Voyager: An Open-Ended Embodied Agent with Large Language Models_ (2023)
+- [GitHub](https://github.com/MineDojo/Voyager)
+
+#### Voyager forks:
+- **QuestLlama**: [atomwalk12/QuestLlama](https://github.com/atomwalk12/QuestLlama) — uses LLaMA 3 models.
+- **Voyager-Ollama**: [Janmorgen/Voyager-Ollama](https://github.com/Janmorgen/Voyager-Ollama) — local LLM with Ollama.
+- **MindAgent** (see below)
+
+### **MindAgent**
+- [Website](https://mindagent.github.io/)
+- Built by Microsoft + Stanford (Fei-Fei Li).
+- Similar LLM+API control via Minecraft.
+- Related to the **World Labs** project.
+
+### **STEVE-1**
+- [GitHub](https://github.com/Shalev-Lifshitz/STEVE-1)
+- By University of Toronto.
+- Learns from Internet-scale video demonstrations.
+- Integrates **MineRL**, **MineCLIP**, **MineDojo**.
+
+### **CraftJarvis**
+- Paper: _GROOT: Learning to Follow Instructions by Watching Gameplay Videos_
+- LLM + Vision model to execute instructions in Minecraft.
+- Similar in spirit to VPT.
+
+---
+
+## 🛠️ Tools, APIs & Other Projects
+
+### **Mineflayer**
+- JavaScript bot API for Minecraft (used by Voyager).
+- Has Python bindings via WebSocket wrappers.
+
+### **Baritone**
+- [GitHub](https://github.com/cabaletta/baritone)
+- Heuristic-based Minecraft pathfinding bot.
+- Often used in client mods like Impact or with automation agents.
+
+### **Minepal**
+- [Minepal Website](https://minepal.net/)
+- “Your AI companion in Minecraft” — LLM-based chatbot player?
+
+### **Altera**
+- [altera.al](https://altera.al/)
+- Effort to build “machines with human qualities” for games.
+- Seems to use LLMs to drive Minecraft characters.
+
+### **World Labs**
+- [worldlabs.ai](https://www.worldlabs.ai/)
+- Research lab from Fei-Fei Li's group.
+- Focused on **Spatial AI** and **Large World Models**.
+- Minecraft is one of their interactive 3D testbeds.
