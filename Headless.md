@@ -49,7 +49,7 @@ mcio inst launch DemoInstance -w DemoWorld
 
 Connect via tigervnc, for example.
 
-## Remote Viewing via SSH
+## Remote Viewing - SSH
 
 You can use SSH port forwarding to view a remote Minecraft instance locally using the `mcio gui` tool.  
 (Note: MCio currently supports only one client connection at a time, so this won't allow simultaneous viewing of a running agent. That feature could be added with minimal effort.)
