@@ -13,7 +13,7 @@ Here are some initial benchmarks to give an idea of performance.
 ### Performance tips
 
 * Use [Sodium](https://modrinth.com/mod/sodium) with MCio.
-    > The `mcio` command has an option to install mods for you, e.g.:
+    > The `mcio` CLI can install it for you, e.g.:
     ```mcio inst mod MyInstance sodium```
 * For headless, set `gpu_lib` / `__GLX_VENDOR_LIBRARY_NAME`. See [[Headless]].
 * Use smaller frame sizes
@@ -21,7 +21,14 @@ Here are some initial benchmarks to give an idea of performance.
 
 There are many optimization opportunities. Expect performance to improve further as MCio continues to evolve.
 
-### Cost (MCio + Sodium)
+### Cost Efficiency (MCio + Sodium)
 
-* g4dn.2xlarge ($0.7520/hr) = 726,702 steps per $1
-* m7i.2xlarg ($0.4032/hr) = 177,679 steps per $1
+Estimated number of steps per $1 of compute:
+
+| Instance         | Price/hr     | Steps/sec | Steps per $1 |
+|------------------|--------------|-----------|---------------|
+| g4dn.2xlarge     | $0.7520      | 151.8     | 726,702       |
+| m7i.2xlarge      | $0.4032      | 19.9      | 177,679       |
+
+_Computed as:_
+`Steps per $1 = (3600 × steps/sec) ÷ price/hr`
