@@ -4,7 +4,7 @@ This is my rough understanding. There are likely errors. Please correct me.
 
 ---
 
-## 🧪 Research Platforms & Projects
+## Research Platforms & Projects
 
 ### **MineRL**
 - Goal: Learn complex tasks from human demonstration and reward.
@@ -69,7 +69,7 @@ This is my rough understanding. There are likely errors. Please correct me.
 
 ---
 
-## 🛠️ Tools, APIs & Other Projects
+## Tools, APIs & Other Projects
 
 ### **Mineflayer**
 - JavaScript bot API for Minecraft (used by Voyager).
