@@ -10,8 +10,6 @@ Welcome to the MCio documentation! [MCio](https://modrinth.com/mod/mcio) is a Mi
 - [Installation Guide](Installation)
 - [Getting Started](Getting-Started)
 - [API Guide](API-Guide)
-- [Build Instructions](Build-Instructions)
-- [Related Projects](Related-Projects)
 
 ## Key Features
 
