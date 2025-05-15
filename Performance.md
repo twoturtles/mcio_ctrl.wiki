@@ -9,6 +9,15 @@ Here are some initial benchmarks to give an idea of performance.
 | **g4dn.2xlarge**        | CPU only           | 10.3          | 8.8       | 11.2   |
 | **m7i.2xlarge**         | CPU only           | 19.9          | 15.9      | 22.1   |
 
+#### Benchmark Method
+
+* The scripts used to collect the data are in [extras](../tree/main/extras)
+    * [mcio_speed_test.py](../blob/main/extras/mcio_speed_test.py)
+    * [minerl_speed_test.py](../blob/main/extras/minerl_speed_test.py)
+* The scripts have the player spin slowly in a circle for a number of steps and measure the performance
+* Default settings are used for Minecraft / Sodium / MineRL
+* The frame size is 640x360 (MineRL default)
+* The results are averaged over several runs of 3000 steps (the MineRL env terminates at 3000)
 
 ### Performance tips
 
