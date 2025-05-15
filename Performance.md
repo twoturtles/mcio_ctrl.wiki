@@ -17,7 +17,7 @@ Here are some initial benchmarks to give an idea of performance.
 * The scripts have the player spin slowly in a circle for a number of steps and measure the performance
 * Default settings are used for Minecraft / Sodium / MineRL
 * The frame size is 640x360 (MineRL default)
-* The results are averaged over several runs of 3000 steps (the MineRL env terminates at 3000)
+* The results are averaged over several runs of 3000 steps each (the MineRL env terminates at 3000)
 
 ### Performance tips
 
