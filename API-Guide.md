@@ -1,10 +1,10 @@
 # Overview
 
 * Please read [Getting Started](Getting-Started) section for background.
-* The `mcio_ctrl` API provides two main functionalities. First is a Minecraft **management api** for installing, launching and managing Minecraft instances. The second is the **agent api** for controlling Minecraft through the MCio mod.
+* The `mcio_ctrl` API provides two main functionalities. First is the **agent api** for controlling Minecraft through the MCio mod. The second is a **management api** for installing, launching and managing Minecraft instances.
 
-## Tip
-When iterating on agent code, it’s helpful to start Minecraft once using the `mcio` CLI, then reconnect from Python code without restarting the game each time.
+### Tip
+When iterating on agent code, it’s helpful to start Minecraft once using the `mcio` CLI, then reconnect the agent from Python code without restarting the game each time.
 
 ```
 # From the command line
