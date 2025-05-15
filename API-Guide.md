@@ -99,7 +99,7 @@ Dict({
 
 ## 2) [MinerlEnv](../blob/main/mcio_ctrl/envs/minerl_env.py)
 
-This environment is compatible with the [MineRL 1.0](https://github.com/minerllabs/minerl) action and observation spaces. Hopefully this makes it easy to test MineRL agents on MCio.
+This environment is compatible with the [MineRL 1.0](https://github.com/minerllabs/minerl) action and observation [spaces](https://minerl.readthedocs.io/en/latest/environments/index.html). Hopefully this makes it easy to test MineRL agents on MCio.
 
 See [minerl_tutorial.py](../blob/main/examples/minerl_tutorial.py) for a simple working example.
 
