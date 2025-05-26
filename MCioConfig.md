@@ -25,9 +25,6 @@ General Options:
   MCIO_HELP                      [boolean] Default: false
     Show this help message and exit
 
-  MCIO_HELP_SKINS                [boolean] Default: false
-    List the default skins and exit
-
   MCIO_MODE                      [OFF, SYNC, ASYNC] Default: ASYNC
     Set the operation mode
 
@@ -69,6 +66,13 @@ Performance Options:
   MCIO_SYNC_SPEED_TEST           [boolean] Default: false
     Enable sync mode speed testing
 
+Other Options:
+  MCIO_SKIN                      [int] Default: 15
+    Skin selection
+
+  MCIO_HELP_SKINS                [boolean] Default: false
+    List the default skins and exit
+
 Advanced Options:
   MCIO_ASYNC_OBSERVATION_TRIGGER [TICK, FRAME] Default: FRAME
     Trigger method for async observations
@@ -79,7 +83,4 @@ Advanced Options:
   MCIO_FRAME_TYPE                [RAW] Default: RAW
     Set the frame type format
 
-Other Options:
-  MCIO_SKIN                      [int] Default: 15
-    Skin selection
 ```
