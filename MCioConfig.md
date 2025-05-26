@@ -15,63 +15,71 @@ The `mcio` command also provides a way to get MCio / Minecraft to print out the 
 mcio inst launch DemoInstance --mcio-help
 ```
 
+```
+MCio Configuration Options
+==========================
+These can be set by environment variable (MCIO_MODE=SYNC) or
+Java system property (-DMCIO_MODE=SYNC)
 
-## MCio Configuration Options
+General Options:
+  MCIO_HELP                      [boolean] Default: false
+    Show this help message and exit
 
-### General Options
+  MCIO_HELP_SKINS                [boolean] Default: false
+    List the default skins and exit
 
-- **`MCIO_HELP`** `[boolean]`  
-  **Default:** `false`  
-  Show this help message and exit.
+  MCIO_MODE                      [OFF, SYNC, ASYNC] Default: ASYNC
+    Set the operation mode
 
-- **`MCIO_MODE`** `[[OFF, SYNC, ASYNC]]`  
-  **Default:** `ASYNC`  
-  Set the operation mode.
+Communication Options:
+  MCIO_OBSERVATION_PORT          [int] Default: 8001
+    Port for sending observations
 
-### Communication Options
+  MCIO_ACTION_PORT               [int] Default: 4001
+    Port for receiving actions
 
-- **`MCIO_OBSERVATION_PORT`** `[int]`  
-  **Default:** `8001`  
-  Port for sending observations.
+  MCIO_OPEN_TO_LAN               [boolean] Default: false
+    Enable LAN multiplayer
 
-- **`MCIO_ACTION_PORT`** `[int]`  
-  **Default:** `4001`  
-  Port for receiving actions.
+  MCIO_OPEN_TO_LAN_PORT          [int] Default: 12001
+    Server listen port
 
-### Display Options
+  MCIO_OPEN_TO_LAN_MODE          [SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR] Default: SPECTATOR
+    Initial multiplayer mode
 
-- **`MCIO_HIDE_WINDOW`** `[boolean]`  
-  **Default:** `false`  
-  Hide the Minecraft window.
+Display Options:
+  MCIO_HIDE_WINDOW               [boolean] Default: false
+    Hide the Minecraft window
 
-- **`MCIO_DO_RETINA_HACK`** `[boolean]`  
-  **Default:** `true`  
-  Disable retina double resolution.
+  MCIO_DO_RETINA_HACK            [boolean] Default: true
+    Disable retina double resolution
 
-### Performance Options
+Performance Options:
+  MCIO_UNLIMITED_FPS             [boolean] Default: SYNC=true, ASYNC=false
+    Disable Minecraft FPS limiting
+    Note: default depends on MCIO_MODE setting
 
-- **`MCIO_UNLIMITED_FPS`** `[boolean]`  
-  **Default:** `SYNC=true`, `ASYNC=false`  
-  Disable Minecraft FPS limiting.  
-  *Note: default depends on `MCIO_MODE` setting.*
+  __GLX_VENDOR_LIBRARY_NAME      [nvidia, amd, mesa]
+    Use to enable a gpu in headless mode on Linux.
 
-- **`__GLX_VENDOR_LIBRARY_NAME`** `['nvidia', 'amd', 'mesa']`  
-  Use to enable a GPU in headless mode on Linux.
+  MCIO_PRELOAD_CHUNKS           [boolean] Default: true
+    Pre-load the initial chunks around the player.
+    Only applies in SYNC mode.
 
-- **`MCIO_SYNC_SPEED_TEST`** `[boolean]`  
-  **Default:** `false`  
-  Enable sync mode speed testing.
+  MCIO_SYNC_SPEED_TEST           [boolean] Default: false
+    Enable sync mode speed testing
 
-### Advanced Options
+Advanced Options:
+  MCIO_ASYNC_OBSERVATION_TRIGGER [TICK, FRAME] Default: FRAME
+    Trigger method for async observations
 
-- **`MCIO_ASYNC_OBSERVATION_TRIGGER`** `[[TICK, FRAME]]`  
-  **Default:** `FRAME`  
-  Trigger method for async observations.
+  MCIO_EXP1                      [boolean] Default: false
+    Enable experimental feature 1
 
-- **`MCIO_EXP1`** `[boolean]`  
-  **Default:** `false`  
-  Enable experimental feature 1. This can improve performance by capturing frames asynchronously. So far it only works on Linux.
+  MCIO_FRAME_TYPE                [RAW] Default: RAW
+    Set the frame type format
 
-- **`MCIO_FRAME_TYPE`** `[[RAW]]`  
-  **Default:** `RAW`  
-  Set the frame type format.
+Other Options:
+  MCIO_SKIN                      [int] Default: 15
+    Skin selection
+```
