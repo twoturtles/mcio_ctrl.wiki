@@ -32,7 +32,11 @@ I've only used `nvidia`, but `amd` and `mesa` are also valid options for the lib
 
 This is easiest and most performant way to check in on an agent in realtime. It uses Minecraft's Open to LAN feature over an ssh tunnel.
 
-### Step 1 - Start an agent with Open to LAN enabled. This uses the CLI, but you can also enable it via RunOptions in code. The default LAN port is 12001.
+### Step 1 - Start an agent with Open to LAN enabled.
+* This uses the CLI option MCIO_OPEN_TO_LAN, but you can also enable it via RunOptions in code.
+* Additional LAN options are:
+  *  MCIO_OPEN_TO_LAN_PORT to select the listen port (Defaults to 12001)
+  *  MCIO_OPEN_TO_LAN_MODE to set the initial game mode for LAN players (Defaults to spectator)
 ```
 MCIO_OPEN_TO_LAN=true __GLX_VENDOR_LIBRARY_NAME=nvidia xvfb-run python run_vpt.py --steps 1000000000
 ```
