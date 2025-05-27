@@ -28,6 +28,23 @@ env = mcio_env.MCioEnv(opts)
 
 I've only used `nvidia`, but `amd` and `mesa` are also valid options for the library name where applicable.
 
+## Remote viewing - Open to LAN over SSH
+
+This is easiest and most performant way to check in on an agent in realtime. It uses Minecraft's Open to LAN feature over an ssh tunnel.
+
+### Step 1 - Start an agent with Open to LAN enabled. This uses the CLI, but you can also enable it via RunOptions in code. The default LAN port is 12001.
+```
+MCIO_OPEN_TO_LAN=true __GLX_VENDOR_LIBRARY_NAME=nvidia xvfb-run python run_vpt.py --steps 1000000000
+```
+
+### Step 2 - Open and SSH tunnel to the host running the agent. This forwards the local port 12001 to port 12001 on the remote host.
+```
+ssh -L 12001:localhost:12001 <remote-host>
+```
+
+### Step 3 - Connect using a local Minecraft instance. Add the ssh tunnel as the server address.
+
+
 ## Remote viewing - VNC
 
 You can use VNC to view the headless desktop if needed.
@@ -49,7 +66,7 @@ mcio inst launch DemoInstance -w DemoWorld
 
 Connect via tigervnc, for example.
 
-## Remote Viewing - SSH
+## Remote Viewing - Frames over SSH
 
 You can use SSH port forwarding to view a remote Minecraft instance locally using the `mcio gui` tool.  
 (Note: MCio currently supports only one client connection at a time, so this won't allow simultaneous viewing of a running agent. That feature could be added with minimal effort.)
