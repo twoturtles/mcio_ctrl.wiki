@@ -42,8 +42,8 @@ MCIO_OPEN_TO_LAN=true __GLX_VENDOR_LIBRARY_NAME=nvidia xvfb-run python run_vpt.p
 ssh -L 12001:localhost:12001 <remote-host>
 ```
 
-### Step 3 - Connect using a local Minecraft instance. Add the ssh tunnel as the server address.
-
+### Step 3 - Connect using a local Minecraft instance. Add the ssh tunnel as the server address - localhost:12001
+![Add Server](images/add_server.png)
 
 ## Remote viewing - VNC
 
