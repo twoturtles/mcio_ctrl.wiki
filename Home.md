@@ -1,6 +1,6 @@
 # MCio Documentation
 
-### [MCio mod](https://github.com/twoturtles/MCio) | [mcio_ctrl](https://github.com/twoturtles/mcio_ctrl) | [Documentation](https://github.com/twoturtles/mcio_ctrl/wiki) | [Discord](https://discord.gg/vaFEBynG)
+### [MCio mod](https://github.com/twoturtles/MCio) | [mcio_ctrl](https://github.com/twoturtles/mcio_ctrl) | [Documentation](https://github.com/twoturtles/mcio_ctrl/wiki) | [Discord](https://discord.gg/PBfdc27h4q)
 
 Welcome to the MCio documentation! [MCio](https://modrinth.com/mod/mcio) is a Minecraft mod that provides a network interface for AI agents, allowing programmatic control of the game through simulated keyboard/mouse inputs while providing video frame and state outputs.
 
