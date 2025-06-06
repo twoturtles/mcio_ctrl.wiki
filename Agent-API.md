@@ -17,7 +17,60 @@ When the menu or inventory are open in Minecraft, a white arrow rendered at the 
 
 ### There are two sample environments.
 
-## 1) [MCioEnv](../blob/main/mcio_ctrl/envs/mcio_env.py)
+## 1) [MinerlEnv](../blob/main/mcio_ctrl/envs/minerl_env.py)
+
+This environment is compatible with the [MineRL 1.0](https://github.com/minerllabs/minerl) action and observation [spaces](https://minerl.readthedocs.io/en/latest/environments/index.html). Hopefully this makes it easy to test MineRL agents on MCio.
+
+See [minerl_tutorial.py](../blob/main/examples/minerl_tutorial.py) for a simple working example.
+
+### Action Space
+```
+Dict({
+    'forward': Discrete(2),
+    'back': Discrete(2),
+    'left': Discrete(2),
+    'right': Discrete(2),
+    'jump': Discrete(2),
+
+    'sneak': Discrete(2),
+    'sprint': Discrete(2),
+    'swapHands': Discrete(2),
+
+    'attack': Discrete(2),
+    'drop': Discrete(2),
+    'pickItem': Discrete(2),
+    'use': Discrete(2)
+
+    'hotbar.1': Discrete(2),
+    'hotbar.2': Discrete(2),
+    'hotbar.3': Discrete(2),
+    'hotbar.4': Discrete(2),
+    'hotbar.5': Discrete(2),
+    'hotbar.6': Discrete(2),
+    'hotbar.7': Discrete(2),
+    'hotbar.8': Discrete(2),
+    'hotbar.9': Discrete(2),
+
+    'inventory': Discrete(2),
+    'camera': Box(low=-180.0, high=180.0, shape=(2,), dtype=float32),
+
+    'ESC': Discrete(2),
+})
+```
+
+`camera` is the relative movement of the viewpoint in degrees.
+
+### Observation Space
+
+```
+Dict({
+    'pov': Box(low=0, high=255, shape=(480, 854, 3), dtype=uint8)
+})
+```
+
+`pov` is a numpy array of the specified size. You can set the frame size when initializing the environment.
+
+## 2) [MCioEnv](../blob/main/mcio_ctrl/envs/mcio_env.py)
 
 This environment mimics the normal Minecraft controls and contains some addional state beyond the frame in the observation space.
 
@@ -71,56 +124,3 @@ Dict({
 `frame` is a numpy array of the specified size. You can set the frame size when initializing the environment.
 
 > Note: The raw action and observation spaces provided by MCio have other entries, but these are the ones exposed by this environment.
-
-## 2) [MinerlEnv](../blob/main/mcio_ctrl/envs/minerl_env.py)
-
-This environment is compatible with the [MineRL 1.0](https://github.com/minerllabs/minerl) action and observation [spaces](https://minerl.readthedocs.io/en/latest/environments/index.html). Hopefully this makes it easy to test MineRL agents on MCio.
-
-See [minerl_tutorial.py](../blob/main/examples/minerl_tutorial.py) for a simple working example.
-
-### Action Space
-```
-Dict({
-    'forward': Discrete(2),
-    'back': Discrete(2),
-    'left': Discrete(2),
-    'right': Discrete(2),
-    'jump': Discrete(2),
-
-    'sneak': Discrete(2),
-    'sprint': Discrete(2),
-    'swapHands': Discrete(2),
-
-    'attack': Discrete(2),
-    'drop': Discrete(2),
-    'pickItem': Discrete(2),
-    'use': Discrete(2)
-
-    'hotbar.1': Discrete(2),
-    'hotbar.2': Discrete(2),
-    'hotbar.3': Discrete(2),
-    'hotbar.4': Discrete(2),
-    'hotbar.5': Discrete(2),
-    'hotbar.6': Discrete(2),
-    'hotbar.7': Discrete(2),
-    'hotbar.8': Discrete(2),
-    'hotbar.9': Discrete(2),
-
-    'inventory': Discrete(2),
-    'camera': Box(low=-180.0, high=180.0, shape=(2,), dtype=float32),
-
-    'ESC': Discrete(2),
-})
-```
-
-`camera` is the relative movement of the viewpoint in degrees.
-
-### Observation Space
-
-```
-Dict({
-    'pov': Box(low=0, high=255, shape=(480, 854, 3), dtype=uint8)
-})
-```
-
-`pov` is a numpy array of the specified size. You can set the frame size when initializing the environment.
