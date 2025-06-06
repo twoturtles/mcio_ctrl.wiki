@@ -7,6 +7,7 @@
 ## Usage Guide
 
 1. [[API-Guide]]
+    1. [[Stats]]
 1. [[MCioConfig]]
 1. [[Headless]]
 1. [[Performance]]
