@@ -7,6 +7,8 @@
 ## Usage Guide
 
 * [[API-Guide]]
+    * [[Agent-API]]
+    * [[Management-API]]
     * [[Stats]]
 * [[MCioConfig]]
 * [[Headless]]
