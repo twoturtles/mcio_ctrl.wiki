@@ -70,8 +70,16 @@ Other Options:
   MCIO_SKIN                      [int] Default: 15
     Skin selection
 
+  MCIO_STATS_RESET               [boolean] Default: true
+    Reset all stats to zero on player connect.
+    This is done by skipping the stats json load.
+
   MCIO_HELP_SKINS                [boolean] Default: false
     List the default skins and exit
+
+  MCIO_HELP_STATS                [boolean] Default: false
+    Generate a sample stats file containing all possible stat entries, then exit
+    The player must enter a world to trigger the generation
 
 Advanced Options:
   MCIO_ASYNC_OBSERVATION_TRIGGER [TICK, FRAME] Default: FRAME
@@ -82,5 +90,4 @@ Advanced Options:
 
   MCIO_FRAME_TYPE                [RAW] Default: RAW
     Set the frame type format
-
 ```
