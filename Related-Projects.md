@@ -76,7 +76,8 @@ This is my rough understanding. There are likely errors. Please correct me.
 - Has Python bindings via WebSocket wrappers.
 
 ### CraftGround
-- Another project in a similar vein to MCio, aiming to modernize and extend the MineRL-style environment.
+- In a similar vein to MCio
+- "CraftGround provides a lightweight and customizable environment for reinforcement learning experiments using Minecraft."
 - [GitHub](https://github.com/yhs0602/CraftGround)
 
 ### **Baritone**
