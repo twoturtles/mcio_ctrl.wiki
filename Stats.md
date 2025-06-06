@@ -1,4 +1,5 @@
-Minecraft keeps track of many player stats — over 8000 in 9 categories. These stats are cached in the gymnasium environment and updated at every step.
+Minecraft keeps track of many player stats — over 8000 in 9 categories. These stats are cached in the gymnasium environment and updated at every step. By default the stats are cleared at the start of every session. You can control this with the MCIO_STATS_RESET option (see [[MCioConfig]]).
+
 
 ```python
 # Sample env.stats_cache
