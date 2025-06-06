@@ -75,6 +75,10 @@ This is my rough understanding. There are likely errors. Please correct me.
 - JavaScript bot API for Minecraft (used by Voyager).
 - Has Python bindings via WebSocket wrappers.
 
+### CraftGround
+- Another project in a similar vein to MCio, aiming to modernize and extend the MineRL-style environment.
+- [GitHub](https://github.com/yhs0602/CraftGround)
+
 ### **Baritone**
 - [GitHub](https://github.com/cabaletta/baritone)
 - Heuristic-based Minecraft pathfinding bot.
