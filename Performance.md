@@ -9,6 +9,8 @@ Here are some initial benchmarks to give an idea of performance.
 | **g4dn.2xlarge**        | CPU only           | 10.3          | 8.8       | 11.2   |
 | **m7i.2xlarge**         | CPU only           | 19.9          | 15.9      | 22.1   |
 
+  > Note: Real-time in Minecraft is 20 steps/second
+
 #### Benchmark Method
 
 * The scripts used to collect the data are in [extras](../tree/main/extras)
